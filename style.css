@@ -3,6 +3,7 @@
 	--primary-color: #b38d70;
 	--base-black: #292524;
 	--base-gray: #9e9894e6;
+	--text-muted: #665c56;
 
 	/* Leaf Colors */
 	--leaf-color-1: #fd9b62;
@@ -1005,7 +1006,7 @@ footer .big-text {
 	margin-top: 1.5rem;
 	font-size: 1.25rem;
 	line-height: 1.6;
-	color: var(--base-gray);
+	color: var(--text-muted);
 }
 
 .section-eyebrow {
@@ -1048,7 +1049,7 @@ footer .big-text {
 	margin-top: 1rem;
 	font-size: 1.25rem;
 	line-height: 1.5;
-	color: var(--base-gray);
+	color: var(--text-muted);
 }
 
 .commands__grid {
@@ -1117,7 +1118,7 @@ footer .big-text {
 .command-group span {
 	font-size: 0.9375rem;
 	line-height: 1.45;
-	color: var(--base-gray);
+	color: var(--text-muted);
 }
 
 @media (max-width: 1024px) {
