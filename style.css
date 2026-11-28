@@ -221,10 +221,6 @@ a.header__discord {
 a.header__discord > .icon.discord {
 	position: absolute;
 	left: 20px;
-	background-image: url(assets/discord_icon.svg);
-	background-repeat: no-repeat;
-	background-position: center;
-	background-size: contain;
 	opacity: 1;
 	width: 19px;
 	height: 19px;
@@ -249,10 +245,6 @@ a.header__discord > .label-wrapper > .text {
 a.header__discord > .label-wrapper > .icon.arrow {
 	position: absolute;
 	right: 0px;
-	background-image: url(assets/arrow-right.svg);
-	background-repeat: no-repeat;
-	background-position: center;
-	background-size: contain;
 	opacity: 0;
 	width: 16px;
 	height: 16px;
