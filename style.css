@@ -1211,12 +1211,37 @@ footer .big-text {
 		gap: 0.75rem;
 	}
 
+	header a.header__support > .icon.support {
+		margin-right: 0;
+	}
+
 	header a.header__discord {
 		padding-inline: 32px 12px;
 	}
 
 	header a.header__discord:hover {
 		padding-inline: 12px 32px;
+	}
+
+	header a.header__discord > .icon.discord {
+		left: 12px;
+	}
+
+	header a.header__discord:hover > .icon.discord {
+		left: 0;
+	}
+
+	header a.header__discord > .label-wrapper > .text {
+		font-size: 0.875rem;
+		line-height: 1.25rem;
+	}
+
+	header a.header__discord > .label-wrapper > .icon.arrow {
+		right: 0;
+	}
+
+	header a.header__discord:hover > .label-wrapper > .icon.arrow {
+		right: 12px;
 	}
 }
 
@@ -1229,6 +1254,11 @@ footer .big-text {
 
 	div.header__left {
 		gap: 8px;
+	}
+
+	header .header__logo {
+		width: 32px;
+		height: 32px;
 	}
 
 	nav.header__right {
@@ -1252,7 +1282,7 @@ footer .big-text {
 	}
 }
 
-@media (max-width: 480px) {
+@media (max-width: 380px) {
 	div.header__left {
 		gap: 0;
 	}
