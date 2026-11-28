@@ -1,12 +1,12 @@
 gsap.registerPlugin(ScrollTrigger);
 gsap.set(
-	".title, .header__brand, .header__right a, .button-primary, .button-primary .label-wrapper .text, .label__title, .label__count, .label__text, .features h2, .feature-item h3, .feature-item p, .feature-item li, .tools_section article h2, .tools_section article p, .additional_features_list li, footer .social-links a, footer .big-text, .hero__image, .sticker, .feature-item, .leaf",
+	".title, .hero__description, .header__brand, .header__right a, .button-primary, .button-primary .label-wrapper .text, .label__title, .label__count, .label__text, .section-eyebrow, .features h2, .feature-item h3, .feature-item p, .feature-item li, .commands h2, .commands__header p, .command-group h3, .command-group li, .tools_section article h2, .tools_section article p, .additional_features_list li, footer .social-links a, footer .big-text, .hero__image, .sticker, .feature-item, .leaf",
 	{ opacity: 0 },
 );
 
 function animateTextWithWheelEffect() {
 	const textElements = document.querySelectorAll(
-		".title, .header__brand, .header__right a, .button-primary, .button-primary .label-wrapper .text, .label__title, .label__count, .label__text, .features h2, .feature-item h3, .feature-item p, .feature-item li, .tools_section article h2, .tools_section article p, .additional_features_list li, footer .social-links a, footer .big-text",
+		".title, .hero__description, .header__brand, .header__right a, .button-primary, .button-primary .label-wrapper .text, .label__title, .label__count, .label__text, .section-eyebrow, .features h2, .feature-item h3, .feature-item p, .feature-item li, .commands h2, .commands__header p, .command-group h3, .command-group li, .tools_section article h2, .tools_section article p, .additional_features_list li, footer .social-links a, footer .big-text",
 	);
 
 	textElements.forEach((element) => {
@@ -40,7 +40,7 @@ function animateTextWithWheelEffect() {
 
 function animateElementsWithBlur() {
 	const elementsToBlur = document.querySelectorAll(
-		".hero__image, .sticker, .feature-item, .tools_section article, .additional_features_list li, .leaf",
+		".hero__image, .sticker, .feature-item, .command-group, .tools_section article, .additional_features_list li, .leaf",
 	);
 
 	elementsToBlur.forEach((element) => {
