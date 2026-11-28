@@ -1204,3 +1204,50 @@ footer .big-text {
 		padding: 1.25rem;
 	}
 }
+
+/* Keep the fixed header compact after the base button rules on small screens. */
+@media (max-width: 768px) {
+	nav.header__right {
+		gap: 0.75rem;
+	}
+
+	a.header__discord {
+		padding-inline: 32px 12px;
+	}
+
+	a.header__discord:hover {
+		padding-inline: 12px 32px;
+	}
+}
+
+@media (max-width: 480px) {
+	header {
+		flex-direction: row;
+		gap: 0.75rem;
+		padding: 0.75rem 1rem;
+	}
+
+	div.header__left {
+		gap: 8px;
+	}
+
+	nav.header__right {
+		flex-wrap: nowrap;
+		justify-content: flex-end;
+		gap: 0.5rem;
+	}
+
+	a.header__support {
+		display: none;
+	}
+
+	a.header__discord {
+		padding-block: 12px;
+		padding-inline: 32px 10px;
+		white-space: nowrap;
+	}
+
+	a.header__discord:hover {
+		padding-inline: 10px 32px;
+	}
+}
