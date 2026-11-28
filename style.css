@@ -906,6 +906,7 @@ section.additional_features {
 
 footer {
 	position: relative;
+	overflow: hidden;
 	display: flex;
 	flex-direction: column;
 	align-items: center;
