@@ -1237,8 +1237,8 @@ footer .big-text {
 		gap: 0.5rem;
 	}
 
-	a.header__support {
-		display: none;
+	header a.header__support {
+		padding: 0.75rem;
 	}
 
 	header a.header__discord {
@@ -1249,5 +1249,15 @@ footer .big-text {
 
 	header a.header__discord:hover {
 		padding-inline: 10px 32px;
+	}
+}
+
+@media (max-width: 380px) {
+	div.header__left {
+		gap: 0;
+	}
+
+	div.header__left > span.header__brand {
+		display: none;
 	}
 }
