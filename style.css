@@ -524,7 +524,7 @@ main section.hero .bottom-section {
 	}
 
 	.sticker#sticker_kaeru_2 {
-		bottom: -8%;
+		display: none;
 	}
 
 	.sticker#sticker_kaeru_3 {
