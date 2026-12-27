@@ -1,8 +1,8 @@
 {
   "title": "Cinematic Kaeru video refresh",
   "base": "main",
-  "after": "048e2f9",
-  "createdAt": "2026-12-27T21:02:03.785632+00:00",
+  "after": "0b8f721",
+  "createdAt": "2026-12-27T21:04:04.819906+00:00",
   "diffThreshold": 24,
   "embedded": true,
   "pairs": [
@@ -13,9 +13,9 @@
       "before": "before/desktop-hero.png",
       "after": "after/desktop-hero.png",
       "beforeSHA256": "3a5af4276f8551a561dd8c5e898a2308c45b347be5072ec3a12a52d0ea41a5e9",
-      "afterSHA256": "389826f94120424e727e2e01a1d0262726435a39e160380e2eb30b804f96cddc",
+      "afterSHA256": "14a1ffa40323c50580405fa929d73705d55f77b1f3d12b3b831c9eedd5d4bc68",
       "identical": false,
-      "changedPercent": 41.96,
+      "changedPercent": 41.99,
       "diff": "diff/desktop-hero.png"
     },
     {
@@ -25,9 +25,9 @@
       "before": "before/desktop-cinema.png",
       "after": "after/desktop-cinema.png",
       "beforeSHA256": "f6cacf876798e9e7b5608f15f71db650ce500b7b475c69e3e10c4633c28edaa0",
-      "afterSHA256": "de9ec8048a3cab07063aac5eb75f0b334a03f16ad70786d3720a8004d565bc93",
+      "afterSHA256": "a683936b29385f7e032548cd075872765cfea6023fb042d50eee2694a9945206",
       "identical": false,
-      "changedPercent": 55.81,
+      "changedPercent": 56.08,
       "diff": "diff/desktop-cinema.png"
     },
     {
@@ -37,9 +37,9 @@
       "before": "before/mobile-hero.png",
       "after": "after/mobile-hero.png",
       "beforeSHA256": "25cc99707e96e77a4416cee2c9a8eecc8edde8e6c8710e6d1fccb8a86883491a",
-      "afterSHA256": "56b5a244b46bb6dd39a087d80730b67870845096cb16220df00305734db38303",
+      "afterSHA256": "ea8af4474a39635e7d673a856523775b1f2974b7bc13f12cd1ea555e4e82d686",
       "identical": false,
-      "changedPercent": 48.06,
+      "changedPercent": 48.0,
       "diff": "diff/mobile-hero.png"
     }
   ]
