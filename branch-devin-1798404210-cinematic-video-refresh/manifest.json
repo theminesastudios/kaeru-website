@@ -1,8 +1,8 @@
 {
   "title": "Cinematic Kaeru video refresh",
-  "base": "HEAD",
-  "after": "working tree",
-  "createdAt": "2026-12-27T20:50:54.562608+00:00",
+  "base": "main",
+  "after": "048e2f9",
+  "createdAt": "2026-12-27T21:02:03.785632+00:00",
   "diffThreshold": 24,
   "embedded": true,
   "pairs": [
@@ -33,13 +33,13 @@
     {
       "id": "mobile-hero",
       "name": "mobile-hero",
-      "note": "The mobile hero keeps the copy and CTA readable while adding the silent video card below.",
+      "note": "The mobile hero keeps the copy and CTA readable while adding the silent video card below; the header button keeps clear icon spacing.",
       "before": "before/mobile-hero.png",
       "after": "after/mobile-hero.png",
       "beforeSHA256": "25cc99707e96e77a4416cee2c9a8eecc8edde8e6c8710e6d1fccb8a86883491a",
-      "afterSHA256": "553e4946f381ce35dacd214e61213f237d0dd4848598fafb8136a30497998341",
+      "afterSHA256": "56b5a244b46bb6dd39a087d80730b67870845096cb16220df00305734db38303",
       "identical": false,
-      "changedPercent": 47.76,
+      "changedPercent": 48.06,
       "diff": "diff/mobile-hero.png"
     }
   ]
