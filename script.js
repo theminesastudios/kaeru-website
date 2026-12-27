@@ -105,32 +105,76 @@ function animateElementsWithBlur() {
 }
 
 function configureCinematicVideos() {
-	const videos = document.querySelectorAll("video");
+	const videos = [...document.querySelectorAll("video")];
+	const heroVideo = document.querySelector(".hero-video");
 	const toggle = document.querySelector(".motion-toggle");
 	const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-	let motionPaused = false;
+	const visibleVideos = new Set();
 
-	const setMotionPaused = (paused) => {
-		motionPaused = paused;
-		videos.forEach((video) => {
-			video.autoplay = !paused;
-			if (paused) {
-				video.pause();
-			} else {
-				video.play().catch(() => {});
-			}
-		});
-		if (toggle) {
-			toggle.setAttribute("aria-pressed", String(paused));
-			toggle.textContent = paused ? "Play motion" : "Pause motion";
-		}
+	const unfinished = (video) => !video.ended && video.dataset.finished !== "true";
+
+	const updateToggle = () => {
+		if (!toggle || !heroVideo) return;
+		toggle.hidden = !unfinished(heroVideo);
+		toggle.setAttribute("aria-pressed", String(heroVideo.paused));
+		toggle.textContent = heroVideo.paused ? "Play motion" : "Pause motion";
 	};
 
-	setMotionPaused(reducedMotion.matches);
-	toggle?.addEventListener("click", () => setMotionPaused(!motionPaused));
-	reducedMotion.addEventListener("change", (event) => {
-		if (event.matches) setMotionPaused(true);
+	const playOnce = (video) => {
+		if (reducedMotion.matches || video.dataset.userPaused === "true" || !unfinished(video)) {
+			return;
+		}
+		video.play().catch(() => {});
+	};
+
+	videos.forEach((video) => {
+		video.addEventListener("play", updateToggle);
+		video.addEventListener("pause", updateToggle);
+		video.addEventListener("ended", () => {
+			video.dataset.finished = "true";
+			video.pause();
+			updateToggle();
+		});
 	});
+
+	const observer = new IntersectionObserver(
+		(entries) => {
+			entries.forEach((entry) => {
+				const video = entry.target;
+				if (entry.isIntersecting) {
+					visibleVideos.add(video);
+					playOnce(video);
+				} else {
+					visibleVideos.delete(video);
+					if (unfinished(video)) video.pause();
+				}
+			});
+			updateToggle();
+		},
+		{ threshold: 0.35 },
+	);
+
+	videos.forEach((video) => observer.observe(video));
+	toggle?.addEventListener("click", () => {
+		if (!heroVideo || !unfinished(heroVideo)) return;
+		if (heroVideo.paused) {
+			heroVideo.dataset.userPaused = "false";
+			heroVideo.play().catch(() => {});
+		} else {
+			heroVideo.dataset.userPaused = "true";
+			heroVideo.pause();
+		}
+		updateToggle();
+	});
+	reducedMotion.addEventListener("change", (event) => {
+		if (event.matches) {
+			videos.forEach((video) => video.pause());
+		} else {
+			visibleVideos.forEach(playOnce);
+		}
+		updateToggle();
+	});
+	updateToggle();
 }
 
 document.addEventListener("DOMContentLoaded", () => {
