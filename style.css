@@ -1217,7 +1217,7 @@ footer .big-text {
 	}
 
 	header a.header__discord {
-		padding-inline: 32px 12px;
+		padding-inline: 42px 12px;
 	}
 
 	header a.header__discord:hover {
@@ -1274,7 +1274,7 @@ footer .big-text {
 
 	header a.header__discord {
 		padding-block: 12px;
-		padding-inline: 32px 10px;
+		padding-inline: 42px 10px;
 		white-space: nowrap;
 	}
 
@@ -1679,22 +1679,3 @@ main section.hero .hero__description {
 	transform: translateY(-1px);
 }
 
-@media (max-width: 768px) {
-	header a.header__discord {
-		padding-inline: 42px 12px;
-	}
-
-	header a.header__discord:hover {
-		padding-inline: 12px 32px;
-	}
-}
-
-@media (max-width: 480px) {
-	header a.header__discord {
-		padding-inline: 42px 10px;
-	}
-
-	header a.header__discord:hover {
-		padding-inline: 10px 32px;
-	}
-}
