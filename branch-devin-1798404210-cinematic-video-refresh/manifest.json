@@ -1,21 +1,21 @@
 {
   "title": "Cinematic Kaeru video refresh",
   "base": "main",
-  "after": "0b8f721",
-  "createdAt": "2026-12-27T21:04:04.819906+00:00",
+  "after": "e0306c4",
+  "createdAt": "2026-12-27T21:42:33.087923+00:00",
   "diffThreshold": 24,
   "embedded": true,
   "pairs": [
     {
       "id": "desktop-hero",
       "name": "desktop-hero",
-      "note": "The static centered hero becomes a split layout with a silent Discord-themed video card and pause control.",
+      "note": "The static centered hero becomes a split layout with a silent Discord-themed video card, pause control, and a full-opacity sticker that does not cover copy.",
       "before": "before/desktop-hero.png",
       "after": "after/desktop-hero.png",
       "beforeSHA256": "3a5af4276f8551a561dd8c5e898a2308c45b347be5072ec3a12a52d0ea41a5e9",
-      "afterSHA256": "14a1ffa40323c50580405fa929d73705d55f77b1f3d12b3b831c9eedd5d4bc68",
+      "afterSHA256": "24f3493109bb9ae1558f5f4dd07411e7ed23e54bcea7753fc3fb03c29e0ca441",
       "identical": false,
-      "changedPercent": 41.99,
+      "changedPercent": 41.75,
       "diff": "diff/desktop-hero.png"
     },
     {
@@ -25,21 +25,21 @@
       "before": "before/desktop-cinema.png",
       "after": "after/desktop-cinema.png",
       "beforeSHA256": "f6cacf876798e9e7b5608f15f71db650ce500b7b475c69e3e10c4633c28edaa0",
-      "afterSHA256": "a683936b29385f7e032548cd075872765cfea6023fb042d50eee2694a9945206",
+      "afterSHA256": "3a958e5d0f5a395895497e84edf01549283da3c38ce922c4015065fd60f4c34c",
       "identical": false,
-      "changedPercent": 56.08,
+      "changedPercent": 55.91,
       "diff": "diff/desktop-cinema.png"
     },
     {
       "id": "mobile-hero",
       "name": "mobile-hero",
-      "note": "The mobile hero keeps the copy and CTA readable while adding the silent video card below; the header button keeps clear icon spacing.",
+      "note": "The mobile hero keeps the copy and CTA readable while adding the silent video card below; the compact Discord header button keeps clear icon spacing.",
       "before": "before/mobile-hero.png",
       "after": "after/mobile-hero.png",
       "beforeSHA256": "25cc99707e96e77a4416cee2c9a8eecc8edde8e6c8710e6d1fccb8a86883491a",
-      "afterSHA256": "ea8af4474a39635e7d673a856523775b1f2974b7bc13f12cd1ea555e4e82d686",
+      "afterSHA256": "5ee66b339fbf42f74f86128c2246449460686ca2f46588d984b509d8e8a67659",
       "identical": false,
-      "changedPercent": 48.0,
+      "changedPercent": 48.46,
       "diff": "diff/mobile-hero.png"
     }
   ]
