@@ -1678,3 +1678,23 @@ main section.hero .hero__description {
 	background: rgba(30, 24, 20, 0.58);
 	transform: translateY(-1px);
 }
+
+@media (max-width: 768px) {
+	header a.header__discord {
+		padding-inline: 42px 12px;
+	}
+
+	header a.header__discord:hover {
+		padding-inline: 12px 32px;
+	}
+}
+
+@media (max-width: 480px) {
+	header a.header__discord {
+		padding-inline: 42px 10px;
+	}
+
+	header a.header__discord:hover {
+		padding-inline: 10px 32px;
+	}
+}
