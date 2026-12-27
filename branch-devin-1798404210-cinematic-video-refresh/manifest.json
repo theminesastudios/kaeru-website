@@ -1,0 +1,46 @@
+{
+  "title": "Cinematic Kaeru video refresh",
+  "base": "HEAD",
+  "after": "working tree",
+  "createdAt": "2026-12-27T20:50:54.562608+00:00",
+  "diffThreshold": 24,
+  "embedded": true,
+  "pairs": [
+    {
+      "id": "desktop-hero",
+      "name": "desktop-hero",
+      "note": "The static centered hero becomes a split layout with a silent Discord-themed video card and pause control.",
+      "before": "before/desktop-hero.png",
+      "after": "after/desktop-hero.png",
+      "beforeSHA256": "3a5af4276f8551a561dd8c5e898a2308c45b347be5072ec3a12a52d0ea41a5e9",
+      "afterSHA256": "389826f94120424e727e2e01a1d0262726435a39e160380e2eb30b804f96cddc",
+      "identical": false,
+      "changedPercent": 41.96,
+      "diff": "diff/desktop-hero.png"
+    },
+    {
+      "id": "desktop-cinema",
+      "name": "desktop-cinema",
+      "note": "The static hero illustration area becomes a three-video cinematic showcase.",
+      "before": "before/desktop-cinema.png",
+      "after": "after/desktop-cinema.png",
+      "beforeSHA256": "f6cacf876798e9e7b5608f15f71db650ce500b7b475c69e3e10c4633c28edaa0",
+      "afterSHA256": "de9ec8048a3cab07063aac5eb75f0b334a03f16ad70786d3720a8004d565bc93",
+      "identical": false,
+      "changedPercent": 55.81,
+      "diff": "diff/desktop-cinema.png"
+    },
+    {
+      "id": "mobile-hero",
+      "name": "mobile-hero",
+      "note": "The mobile hero keeps the copy and CTA readable while adding the silent video card below.",
+      "before": "before/mobile-hero.png",
+      "after": "after/mobile-hero.png",
+      "beforeSHA256": "25cc99707e96e77a4416cee2c9a8eecc8edde8e6c8710e6d1fccb8a86883491a",
+      "afterSHA256": "553e4946f381ce35dacd214e61213f237d0dd4848598fafb8136a30497998341",
+      "identical": false,
+      "changedPercent": 47.76,
+      "diff": "diff/mobile-hero.png"
+    }
+  ]
+}
