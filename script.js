@@ -1,6 +1,6 @@
 gsap.registerPlugin(ScrollTrigger);
 gsap.set(
-	".title, .hero__description, .header__brand, .header__right a, .button-primary, .button-primary .label-wrapper .text, .label__title, .label__count, .label__text, .section-eyebrow, .cinema__header h2, .cinema__header p, .features h2, .feature-item h3, .feature-item p, .feature-item li, .commands h2, .commands__header p, .command-group h3, .command-group li, .tools_section article h2, .tools_section article p, .additional_features_list li, footer .social-links a, footer .big-text, .hero__visual, .cinema-card, .sticker, .feature-item, .leaf",
+	".title, .hero__description, .header__brand, .header__right a, .button-primary, .button-primary .label-wrapper .text, .label__title, .label__count, .label__text, .section-eyebrow, .cinema__header h2, .cinema__header p, .features h2, .feature-item h3, .feature-item p, .feature-item li, .commands h2, .commands__header p, .command-group h3, .command-group li, .tools_section article h2, .tools_section article p, .additional_features_list li, footer .social-links a, footer .big-text, .hero__visual, .cinema-card, #sticker_kaeru_2, #sticker_kaeru_3, .feature-item, .leaf",
 	{ opacity: 0 },
 );
 
@@ -40,7 +40,7 @@ function animateTextWithWheelEffect() {
 
 function animateElementsWithBlur() {
 	const elementsToBlur = document.querySelectorAll(
-		".hero__visual, .cinema-card, .sticker, .feature-item, .command-group, .tools_section article, .additional_features_list li, .leaf",
+		".hero__visual, .cinema-card, #sticker_kaeru_2, #sticker_kaeru_3, .feature-item, .command-group, .tools_section article, .additional_features_list li, .leaf",
 	);
 
 	elementsToBlur.forEach((element) => {
