@@ -1,33 +1,33 @@
 {
   "title": "Cinematic Kaeru video refresh",
   "base": "main",
-  "after": "e0306c4",
-  "createdAt": "2026-12-27T21:42:33.087923+00:00",
+  "after": "d441c3a",
+  "createdAt": "2026-12-27T22:05:13.155887+00:00",
   "diffThreshold": 24,
   "embedded": true,
   "pairs": [
     {
       "id": "desktop-hero",
       "name": "desktop-hero",
-      "note": "The static centered hero becomes a split layout with a silent Discord-themed video card, pause control, and a full-opacity sticker that does not cover copy.",
+      "note": "The static centered hero becomes a split layout with a silent AV1/MP4 video card, pause control, and a full-opacity sticker that does not cover copy.",
       "before": "before/desktop-hero.png",
       "after": "after/desktop-hero.png",
       "beforeSHA256": "3a5af4276f8551a561dd8c5e898a2308c45b347be5072ec3a12a52d0ea41a5e9",
-      "afterSHA256": "24f3493109bb9ae1558f5f4dd07411e7ed23e54bcea7753fc3fb03c29e0ca441",
+      "afterSHA256": "264ae2529b3417cf4abccd2e2fc2701705ef98a7cf4bb59bd2f1e8049e02226e",
       "identical": false,
-      "changedPercent": 41.75,
+      "changedPercent": 41.77,
       "diff": "diff/desktop-hero.png"
     },
     {
       "id": "desktop-cinema",
       "name": "desktop-cinema",
-      "note": "The static hero illustration area becomes a three-video cinematic showcase.",
+      "note": "The static hero illustration area becomes a three-video cinematic showcase; each video plays once in view and freezes on its final frame.",
       "before": "before/desktop-cinema.png",
       "after": "after/desktop-cinema.png",
       "beforeSHA256": "f6cacf876798e9e7b5608f15f71db650ce500b7b475c69e3e10c4633c28edaa0",
-      "afterSHA256": "3a958e5d0f5a395895497e84edf01549283da3c38ce922c4015065fd60f4c34c",
+      "afterSHA256": "0645a6945fc30fe76cfb97c92fcfb2a8fc8123fd5e26975b7aa2284f13ec8251",
       "identical": false,
-      "changedPercent": 55.91,
+      "changedPercent": 55.79,
       "diff": "diff/desktop-cinema.png"
     },
     {
@@ -37,9 +37,9 @@
       "before": "before/mobile-hero.png",
       "after": "after/mobile-hero.png",
       "beforeSHA256": "25cc99707e96e77a4416cee2c9a8eecc8edde8e6c8710e6d1fccb8a86883491a",
-      "afterSHA256": "5ee66b339fbf42f74f86128c2246449460686ca2f46588d984b509d8e8a67659",
+      "afterSHA256": "93cedf622f9c37e7fc48aecb1bea8edc3daf1257bb5e812c5339e0a12260b791",
       "identical": false,
-      "changedPercent": 48.46,
+      "changedPercent": 48.49,
       "diff": "diff/mobile-hero.png"
     }
   ]
