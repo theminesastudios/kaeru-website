@@ -1,45 +1,45 @@
 {
   "title": "Cinematic Kaeru video refresh",
   "base": "main",
-  "after": "d441c3a",
-  "createdAt": "2026-12-27T22:05:13.155887+00:00",
+  "after": "91bca6d",
+  "createdAt": "2026-12-28T04:04:48.334118+00:00",
   "diffThreshold": 24,
   "embedded": true,
   "pairs": [
     {
       "id": "desktop-hero",
       "name": "desktop-hero",
-      "note": "The static centered hero becomes a split layout with a silent AV1/MP4 video card, pause control, and a full-opacity sticker that does not cover copy.",
+      "note": "The static centered hero becomes a clean split layout with a silent AV1/MP4 video card, circular progress play/pause control, and a full-opacity sticker.",
       "before": "before/desktop-hero.png",
       "after": "after/desktop-hero.png",
       "beforeSHA256": "3a5af4276f8551a561dd8c5e898a2308c45b347be5072ec3a12a52d0ea41a5e9",
-      "afterSHA256": "264ae2529b3417cf4abccd2e2fc2701705ef98a7cf4bb59bd2f1e8049e02226e",
+      "afterSHA256": "c0f36049fdfb361895796de52eff7609dfb6288481c73bdc5c6836c3d5c19d98",
       "identical": false,
-      "changedPercent": 41.77,
+      "changedPercent": 41.4,
       "diff": "diff/desktop-hero.png"
     },
     {
       "id": "desktop-cinema",
       "name": "desktop-cinema",
-      "note": "The static hero illustration area becomes a three-video cinematic showcase; each video plays once in view and freezes on its final frame.",
+      "note": "The static hero illustration area becomes a clean three-video cinematic showcase; each video plays once in view and freezes on its final frame without overlay labels.",
       "before": "before/desktop-cinema.png",
       "after": "after/desktop-cinema.png",
       "beforeSHA256": "f6cacf876798e9e7b5608f15f71db650ce500b7b475c69e3e10c4633c28edaa0",
-      "afterSHA256": "0645a6945fc30fe76cfb97c92fcfb2a8fc8123fd5e26975b7aa2284f13ec8251",
+      "afterSHA256": "b19a1a6b693bcc01e991f242096f700c15e95291555cc8bd9fb9766f518dc767",
       "identical": false,
-      "changedPercent": 55.79,
+      "changedPercent": 55.07,
       "diff": "diff/desktop-cinema.png"
     },
     {
       "id": "mobile-hero",
       "name": "mobile-hero",
-      "note": "The mobile hero keeps the copy and CTA readable while adding the silent video card below; the compact Discord header button keeps clear icon spacing.",
+      "note": "The mobile hero keeps the copy and CTA readable while adding the clean silent video card below; the compact Discord header button keeps clear icon spacing.",
       "before": "before/mobile-hero.png",
       "after": "after/mobile-hero.png",
       "beforeSHA256": "25cc99707e96e77a4416cee2c9a8eecc8edde8e6c8710e6d1fccb8a86883491a",
-      "afterSHA256": "93cedf622f9c37e7fc48aecb1bea8edc3daf1257bb5e812c5339e0a12260b791",
+      "afterSHA256": "217f28acd3c0504933df03d83000eb645e2b7e30f04ba12decd027b5677eca4d",
       "identical": false,
-      "changedPercent": 48.49,
+      "changedPercent": 47.36,
       "diff": "diff/mobile-hero.png"
     }
   ]
