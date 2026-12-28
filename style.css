@@ -1579,6 +1579,10 @@ main section.hero .hero__description {
 	outline-offset: 3px;
 }
 
+.motion-toggle[hidden] {
+	display: none;
+}
+
 .motion-toggle__progress {
 	position: absolute;
 	inset: 0;
