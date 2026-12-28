@@ -1381,41 +1381,6 @@ main section.hero .hero__description {
 	object-position: center 38%;
 }
 
-.hero-video-overlay {
-	position: absolute;
-	right: 0;
-	bottom: 0;
-	left: 0;
-	display: flex;
-	flex-direction: column;
-	gap: 0.35rem;
-	padding: 4.5rem 1.5rem 1.35rem;
-	background: linear-gradient(180deg, transparent, rgba(30, 24, 20, 0.76));
-	color: #fff8ed;
-	pointer-events: none;
-}
-
-.hero-video-overlay span,
-.cinema-card__overlay span {
-	width: fit-content;
-	padding: 0.32rem 0.62rem;
-	border: 1px solid rgba(255, 248, 237, 0.28);
-	border-radius: 999px;
-	background: rgba(255, 248, 237, 0.14);
-	backdrop-filter: blur(12px);
-	font-size: 0.72rem;
-	font-weight: 800;
-	letter-spacing: 0.08em;
-	text-transform: uppercase;
-}
-
-.hero-video-overlay strong {
-	max-width: 360px;
-	font-size: clamp(1rem, 1.6vw, 1.3rem);
-	line-height: 1.25;
-	letter-spacing: -0.02em;
-}
-
 .cinema {
 	position: relative;
 	margin-top: clamp(6rem, 9vw, 9rem);
@@ -1482,33 +1447,6 @@ main section.hero .hero__description {
 
 .cinema-card--accent {
 	border-color: rgba(41, 37, 36, 0.18);
-}
-
-.cinema-card__overlay {
-	position: absolute;
-	right: 0;
-	bottom: 0;
-	left: 0;
-	display: flex;
-	flex-direction: column;
-	align-items: flex-start;
-	gap: 0.55rem;
-	padding: 4rem 1.4rem 1.3rem;
-	background: linear-gradient(180deg, transparent, rgba(30, 24, 20, 0.7));
-	color: #fff8ed;
-	pointer-events: none;
-}
-
-.cinema-card__overlay h3 {
-	max-width: 480px;
-	font-size: clamp(1.35rem, 2.3vw, 2rem);
-	line-height: 1.1;
-	letter-spacing: -0.025em;
-}
-
-.cinema-card--small .cinema-card__overlay {
-	padding: 2.5rem 1rem 0.95rem;
-	background: linear-gradient(180deg, transparent, rgba(30, 24, 20, 0.62));
 }
 
 .features {
@@ -1586,14 +1524,6 @@ main section.hero .hero__description {
 		padding-inline: 0.5rem;
 	}
 
-	.hero-video-overlay {
-		padding: 3.5rem 1rem 1rem;
-	}
-
-	.hero-video-overlay strong {
-		font-size: 0.95rem;
-	}
-
 	.cinema__stack {
 		grid-template-columns: 1fr;
 	}
@@ -1625,22 +1555,82 @@ main section.hero .hero__description {
 	top: 1rem;
 	right: 1rem;
 	z-index: 3;
-	padding: 0.45rem 0.7rem;
-	border: 1px solid rgba(255, 248, 237, 0.32);
-	border-radius: 999px;
-	background: rgba(30, 24, 20, 0.38);
+	display: grid;
+	place-items: center;
+	width: 2.75rem;
+	height: 2.75rem;
+	padding: 0;
+	border: 1px solid rgba(255, 248, 237, 0.3);
+	border-radius: 50%;
+	background: rgba(30, 24, 20, 0.42);
 	backdrop-filter: blur(12px);
 	color: #fff8ed;
-	font: inherit;
-	font-size: 0.72rem;
-	font-weight: 800;
-	letter-spacing: 0.04em;
 	cursor: pointer;
 	transition: background 0.2s, transform 0.2s;
 }
 
 .motion-toggle:hover {
-	background: rgba(30, 24, 20, 0.58);
+	background: rgba(30, 24, 20, 0.6);
 	transform: translateY(-1px);
+}
+
+.motion-toggle:focus-visible {
+	outline: 2px solid #fff8ed;
+	outline-offset: 3px;
+}
+
+.motion-toggle__progress {
+	position: absolute;
+	inset: 0;
+	width: 100%;
+	height: 100%;
+	transform: rotate(-90deg);
+}
+
+.motion-toggle__track,
+.motion-toggle__bar {
+	fill: none;
+	stroke-width: 2.5;
+}
+
+.motion-toggle__track {
+	stroke: rgba(255, 248, 237, 0.24);
+}
+
+.motion-toggle__bar {
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-dasharray: 100;
+	stroke-dashoffset: 100;
+	transition: stroke-dashoffset 0.2s linear;
+}
+
+.motion-toggle.is-loading .motion-toggle__progress {
+	animation: motion-toggle-spin 0.8s linear infinite;
+}
+
+.motion-toggle__icon {
+	position: relative;
+	z-index: 1;
+	width: 0.95rem;
+	height: 0.95rem;
+}
+
+.motion-toggle__icon--play {
+	display: none;
+}
+
+.motion-toggle.is-paused .motion-toggle__icon--pause {
+	display: none;
+}
+
+.motion-toggle.is-paused .motion-toggle__icon--play {
+	display: block;
+}
+
+@keyframes motion-toggle-spin {
+	to {
+		transform: rotate(270deg);
+	}
 }
 

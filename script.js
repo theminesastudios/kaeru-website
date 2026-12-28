@@ -109,15 +109,23 @@ function configureCinematicVideos() {
 	const heroVideo = document.querySelector(".hero-video");
 	const toggle = document.querySelector(".motion-toggle");
 	const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+	const progressBar = toggle?.querySelector(".motion-toggle__bar");
 	const visibleVideos = new Set();
 
 	const unfinished = (video) => !video.ended && video.dataset.finished !== "true";
 
 	const updateToggle = () => {
 		if (!toggle || !heroVideo) return;
+		const isPaused = heroVideo.paused;
 		toggle.hidden = !unfinished(heroVideo);
-		toggle.setAttribute("aria-pressed", String(heroVideo.paused));
-		toggle.textContent = heroVideo.paused ? "Play motion" : "Pause motion";
+		toggle.classList.toggle("is-paused", isPaused);
+		toggle.classList.toggle("is-loading", !isPaused && heroVideo.readyState < 3);
+		toggle.setAttribute("aria-pressed", String(isPaused));
+		toggle.setAttribute("aria-label", isPaused ? "Play video" : "Pause video");
+		if (progressBar) {
+			const progress = heroVideo.duration ? Math.min(1, heroVideo.currentTime / heroVideo.duration) : 0;
+			progressBar.style.strokeDashoffset = String(100 - progress * 100);
+		}
 	};
 
 	const playOnce = (video) => {
@@ -155,6 +163,9 @@ function configureCinematicVideos() {
 	);
 
 	videos.forEach((video) => observer.observe(video));
+	["timeupdate", "loadedmetadata", "waiting", "canplay"].forEach((eventName) => {
+		heroVideo?.addEventListener(eventName, updateToggle);
+	});
 	toggle?.addEventListener("click", () => {
 		if (!heroVideo || !unfinished(heroVideo)) return;
 		if (heroVideo.paused) {
