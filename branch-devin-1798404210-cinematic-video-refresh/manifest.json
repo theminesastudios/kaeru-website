@@ -1,8 +1,8 @@
 {
   "title": "Cinematic Kaeru video refresh",
   "base": "main",
-  "after": "91bca6d",
-  "createdAt": "2026-12-28T04:04:48.334118+00:00",
+  "after": "9e2d228",
+  "createdAt": "2026-12-28T04:25:12.436928+00:00",
   "diffThreshold": 24,
   "embedded": true,
   "pairs": [
