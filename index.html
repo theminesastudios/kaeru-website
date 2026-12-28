@@ -105,8 +105,10 @@
 				id="hero"
 			>
 				<div class="container">
-					<!-- Title -->
-					<h1 class="title">
+					<div class="hero__layout">
+						<div class="hero__copy">
+							<!-- Title -->
+							<h1 class="title">
 						AI support &
 						<br /><mark>moderation.</mark>
 					</h1>
@@ -196,6 +198,41 @@
 							</svg>
 						</div>
 					</div>
+						</div>
+
+						<div class="hero__visual">
+							<div class="hero-video-shell">
+								<video
+									class="hero-video"
+									poster="assets/videos/kaeru-discord-poster.webp"
+									muted
+									playsinline
+									preload="none"
+									aria-label="Kaeru presenting a glowing Discord symbol"
+								>
+									<source src="assets/videos/kaeru-discord.webm" type='video/webm; codecs="av01.0.04M.08"' />
+									<source src="assets/videos/kaeru-discord.mp4" type="video/mp4" />
+								</video>
+								<button
+									class="motion-toggle"
+									type="button"
+									aria-pressed="false"
+									aria-label="Pause video"
+								>
+									<svg class="motion-toggle__progress" viewBox="0 0 36 36" aria-hidden="true">
+										<circle class="motion-toggle__track" cx="18" cy="18" r="15.9155" pathLength="100"></circle>
+										<circle class="motion-toggle__bar" cx="18" cy="18" r="15.9155" pathLength="100"></circle>
+									</svg>
+									<svg class="motion-toggle__icon motion-toggle__icon--pause" viewBox="0 0 16 16" aria-hidden="true">
+										<path d="M4 3h2.5v10H4zM9.5 3H12v10H9.5z" fill="currentColor" />
+									</svg>
+									<svg class="motion-toggle__icon motion-toggle__icon--play" viewBox="0 0 16 16" aria-hidden="true">
+										<path d="M5 3.2v9.6L12.8 8z" fill="currentColor" />
+									</svg>
+								</button>
+							</div>
+						</div>
+					</div>
 
 					<img
 						class="sticker"
@@ -206,18 +243,63 @@
 				</div>
 			</section>
 
-			<!-- Hero Image -->
-			<picture class="hero__image-container">
-				<source
-					media="(max-width: 768px)"
-					srcset="assets/hero_image.png"
-				/>
-				<img
-					class="hero__image"
-					src="assets/hero_image.png"
-					alt=""
-				/>
-			</picture>
+			<!-- Cinematic Showcase -->
+			<section
+				class="cinema"
+				aria-labelledby="cinema-title"
+			>
+				<div class="cinema__header">
+					<span class="section-eyebrow">A livelier welcome</span>
+					<h2 id="cinema-title">A warmer face for the work happening behind the scenes.</h2>
+					<p>
+						Kaeru's fantasy-inspired motion art gives the bot a recognizable personality
+						while the product stays focused on fast, practical server operations.
+					</p>
+				</div>
+
+				<div class="cinema__grid">
+					<article class="cinema-card cinema-card--wide">
+						<video
+							poster="assets/videos/kaeru-world-poster.webp"
+							muted
+							playsinline
+							preload="none"
+							aria-label="Kaeru smiling in a bright fantasy city"
+						>
+							<source src="assets/videos/kaeru-world.webm" type='video/webm; codecs="av01.0.04M.08"' />
+							<source src="assets/videos/kaeru-world.mp4" type="video/mp4" />
+						</video>
+					</article>
+
+					<div class="cinema__stack">
+						<article class="cinema-card cinema-card--small">
+							<video
+								poster="assets/videos/kaeru-action-poster.webp"
+								muted
+								playsinline
+								preload="none"
+								aria-label="Kaeru casting magic across a fantasy skyline"
+							>
+								<source src="assets/videos/kaeru-action.webm" type='video/webm; codecs="av01.0.04M.08"' />
+								<source src="assets/videos/kaeru-action.mp4" type="video/mp4" />
+							</video>
+						</article>
+
+						<article class="cinema-card cinema-card--small cinema-card--accent">
+							<video
+								poster="assets/videos/kaeru-reaction-poster.webp"
+								muted
+								playsinline
+								preload="none"
+								aria-label="Kaeru winking in a bold graphic style"
+							>
+								<source src="assets/videos/kaeru-reaction.webm" type='video/webm; codecs="av01.0.04M.08"' />
+								<source src="assets/videos/kaeru-reaction.mp4" type="video/mp4" />
+							</video>
+						</article>
+					</div>
+				</div>
+			</section>
 
 			<!-- Features -->
 			<section class="features">
